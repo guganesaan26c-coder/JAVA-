@@ -29,6 +29,8 @@ function temperatureConverter(temperature, unit) {
 
 ## 4. Why is 0 a valid input for your function, but not for the shop function below?
 
+In temperature scales (Celsius and Fahrenheit), 0 is an actual, valid measurement (the freezing point of water in Celsius). It represents a real physical state, not the absence of data.
+
 Your function accepts a temperature of 0: `temperatureConverter(0, "C")` returns 32.
 
 The function below calculates what a customer pays in an online shop. `unitPrice` is the price

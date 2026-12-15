@@ -48,3 +48,4 @@ printItems(favoriteFoods);
 // 8. 
 console.log(favoriteFoods);
 console.log(selectedFoods);
+

@@ -12,7 +12,7 @@ function printItems(items) {
   }
 }
 
-// 1. 
+// 1. test
 printItems(favoriteFoods);
 
 // 2.  

@@ -17,6 +17,9 @@ unknown operation
 
 ## 3. A classmate checks for zero first. What does `basicCalculator(10, 0, "add")` return? Is that right? Where must the check for zero go?
 
+ The check for zero must go inside the "divide" block, right before return firstNumber / secondNumber;. Dividing by zero is the only operation where a 0 divisor causes an error.
+
+
 ```js
 function basicCalculator(firstNumber, secondNumber, operation) {
   if (secondNumber === 0) {

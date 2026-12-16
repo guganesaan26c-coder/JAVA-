@@ -45,7 +45,7 @@ const selectedFoods = favoriteFoods.slice(0, 3);
 console.log(selectedFoods);
 printItems(favoriteFoods);
 
-// 8. 
+// 8. -
 console.log(favoriteFoods);
 console.log(selectedFoods);
 

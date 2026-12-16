@@ -1,0 +1,10 @@
+Important JavaScript concepts to remember
+Concept	Meaning
+for loop	Repeats code
+<	Less than
+<=	Less than or equal
+let	Creates a variable
+count = count + 1	Increases count by one
+return	Sends the result back
+NaN	Not a Number
+undefined	A value that has not been defined

@@ -3,6 +3,7 @@
 # 1. What was the output of the required tests, before the extra rules?
 86
 32.22222
+32
 null
 
 ## 2. What was the output of the six calls in "Extra rules"?
@@ -13,6 +14,8 @@ null
 null
 null
 ## 3. A classmate's version gives 86 for `temperatureConverter(30, "C")`, but a wrong result for `temperatureConverter(90, "F")`. What does it return, and which line is wrong? Why is the first formula correct without brackets?
+
+return temperature - 32 * 5 / 9;
 
 ```js
 function temperatureConverter(temperature, unit) {
@@ -28,6 +31,8 @@ function temperatureConverter(temperature, unit) {
 
 
 ## 4. Why is 0 a valid input for your function, but not for the shop function below?
+
+ 0 is valid in temperatureConverter: On temperature scales like Celsius and Fahrenheit, 0 is a real, measurable temperature (such as the freezing point of water at 0°C), not "nothing" or missing data.
 
 In temperature scales (Celsius and Fahrenheit), 0 is an actual, valid measurement (the freezing point of water in Celsius). It represents a real physical state, not the absence of data.
 

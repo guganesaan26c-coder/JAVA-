@@ -22,6 +22,8 @@ one
 
 ## 3. A classmate's `sumArray` must return the sum of all the numbers in the array. What does `sumArray([1, 2, 3])` print with this version? In which iteration does it go wrong, and why? Which character do you change to fix it?
 
+the out put is nan
+
 for (let index = 0; index < numbers.length; index += 1)
 
 ```js
@@ -38,6 +40,8 @@ console.log(sumArray([1, 2, 3]));
 
 
 ## 4. A classmate's function must return how many items of `letters` are exactly the same as `specificLetter`. What happens when you call it? Why? How do you fix it?
+
+The function produces a ReferenceError because count is declared inside the loop and cannot be accessed outside the loop.
 
 let count = 0; is declared inside the for loop block ({ ... }). Bcs let is block-scoped, count only exists inside that loop and cannot be accessed by return count; outside of it. Furthermore, even if it were accessible, declaring it inside the loop would reset count back to 0 on every iteration
 

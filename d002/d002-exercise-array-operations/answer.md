@@ -3,13 +3,12 @@
 ## 1. In the required sequence, before the extra rules: does each method change `favoriteFoods`? What does it return? What does the array have after it?
 
 | Method | Changes favoriteFoods? | Returns | Array after |
-| --- | --- | --- | --- |
-| push |  |  |  |
-| pop |  |  |  |
-| shift |  |  |  |
-| unshift |  |  |  |
-| splice |  |  |  |
-| slice |  |  |  |
+| --- | -| --- | --- |
+| push |   yes   |                |New array length         |        
+| pop |    yes|                   |Removed last item         |
+| shift |  yes   |                |Removed first item         |
+| unshift| yes   |                |New array length         |         |
+| slice   |yes   |                |Array of removed items         |
 
 ## 2. What was the output of the lines in "Extra rules"?
 The "Extra rules" code snippet is missing from your message. Paste those lines of code here, and I will give you the exact output!
